@@ -11,15 +11,8 @@
       overflow: hidden;
       position: relative;
     }
-    h1 {
-      color: #0066cc;
-      font-size: 48px;
-    }
-    h2 {
-      color: #004080;
-      font-size: 22px;
-      margin-bottom: 40px;
-    }
+    h1 { color: #0066cc; font-size: 48px; }
+    h2 { color: #004080; font-size: 22px; margin-bottom: 40px; }
     input {
       width: 300px;
       padding: 10px;
@@ -37,9 +30,7 @@
       border: none;
       border-radius: 5px;
     }
-    button:hover {
-      background-color: #2673cc;
-    }
+    button:hover { background-color: #2673cc; }
     #result {
       margin-top: 40px;
       font-size: 22px;
